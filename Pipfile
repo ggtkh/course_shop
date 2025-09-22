@@ -1,0 +1,14 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+autopep8 = "*"
+django = "==4.0.8"
+django-tastypie = "==0.14.4"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
